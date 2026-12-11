@@ -3,24 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Studio Membership — a private studio, one simple membership</title>
-<meta name="description" content="Preview of a members-only studio platform. Exclusive releases, discreet billing, one-click cancellation, and an interface designed for comfort at any age. Adults 18+.">
+<title>Studio — the community app and private studio for bears</title>
+<meta name="description" content="A community app for the bear scene: see who's nearby, chat, and unlock the private studio. Built to be easy on the eyes at any age. Adults 18+.">
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="styles.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23171614'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23F3ECDF' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171614'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23e6b88f' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 
 <header class="site">
   <div class="wrap bar">
-    <a class="wordmark" href="#" aria-label="Studio Membership — home">
+    <a class="wordmark" href="#" aria-label="Studio — home">
       <span class="mark" aria-hidden="true">S</span>
-      <span class="name">Studio&nbsp;Membership</span>
+      <span class="name">Studio</span>
     </a>
     <nav aria-label="Primary">
-      <a href="#why">Why join</a>
+      <a href="#app">The app</a>
       <a href="#plans">Plans</a>
+      <a href="#safety">Safety</a>
       <a href="#accessibility">Accessibility</a>
       <a href="#faq">Questions</a>
     </nav>
@@ -31,106 +32,134 @@
 <main id="main">
 
   <section class="hero wrap" aria-labelledby="hero-title">
-    <p class="eyebrow">Preview build · membership opens soon</p>
-    <h1 id="hero-title">A private studio.<br>One simple membership.</h1>
-    <p class="lede">Exclusive releases from one studio, streamed in your browser. Built to be easy on the eyes and simple to use — for adults of every age.</p>
-    <p class="actions">
-      <a class="btn primary" href="#plans">See plans</a>
-      <a class="btn ghost" href="#faq">Common questions</a>
-    </p>
-    <p class="fineprint">Adults 18+ only. This page is a preview; billing and age verification go live at launch.</p>
+    <div class="hero-copy">
+      <p class="eyebrow">iOS &amp; Android · opening soon</p>
+      <h1 id="hero-title">Meet nearby.<br>Chat. Watch our studio.</h1>
+      <p class="lede">A community app for bears and the men who love them — see who’s around, start a conversation, and unlock the private studio. One membership, built to be comfortable at any age.</p>
+      <p class="actions">
+        <a class="btn primary" href="#plans">See plans</a>
+        <a class="btn ghost" href="#app">How it works</a>
+      </p>
+      <p class="fineprint">Adults 18+ only. Age verification is required at signup. This page is a preview; the app opens at launch.</p>
+    </div>
+
+    <div class="phone" role="img" aria-label="Preview of the app: a grid of nearby member profiles with distance badges, and a chat preview.">
+      <div class="phone-screen" aria-hidden="true">
+        <div class="ph-top">
+          <span class="ph-logo">Studio</span>
+          <span class="ph-chip">18+</span>
+        </div>
+        <div class="ph-search">Nearby · 5 km ▾</div>
+        <div class="ph-grid">
+          <div class="tile"><span class="av a1">M</span><span class="t-name">Marek, 42</span><span class="t-dist">800 m</span></div>
+          <div class="tile"><span class="av a2">D</span><span class="t-name">Dee, 35</span><span class="t-dist">1.4 km</span></div>
+          <div class="tile"><span class="av a3">J</span><span class="t-name">Josh, 51</span><span class="t-dist">2 km</span></div>
+          <div class="tile"><span class="av a4">R</span><span class="t-name">Rafa, 29</span><span class="t-dist">3 km</span></div>
+          <div class="tile"><span class="av a5">T</span><span class="t-name">Theo, 63</span><span class="t-dist">3 km</span></div>
+          <div class="tile"><span class="av a6">P</span><span class="t-name">Piet, 47</span><span class="t-dist">5 km</span></div>
+        </div>
+        <div class="ph-chat">
+          <span class="bubble in">Hey — nice profile. Bear night on Friday?</span>
+          <span class="bubble out">I’m in. First round’s mine.</span>
+        </div>
+        <div class="ph-nav"><span>Nearby</span><span>Chat</span><span>Studio</span><span>Me</span></div>
+      </div>
+    </div>
   </section>
 
-  <section id="why" class="wrap section" aria-labelledby="why-title">
-    <h2 id="why-title">Why members stay</h2>
+  <section id="app" class="wrap section" aria-labelledby="app-title">
+    <h2 id="app-title">How it works</h2>
+    <ol class="steps">
+      <li><span class="step-n">1</span><h3>Create your profile</h3><p>Photos, a few honest details, and what you’re looking for. You control who sees what — including a private album.</p></li>
+      <li><span class="step-n">2</span><h3>Get verified (18+)</h3><p>A specialist service confirms your age once, in about a minute. Only a pass or fail result is kept — never your ID.</p></li>
+      <li><span class="step-n">3</span><h3>Meet, chat, watch</h3><p>Browse nearby, tap to say hello, and open the private studio whenever you like. Cancel any time, online.</p></li>
+    </ol>
+  </section>
+
+  <section id="features" class="wrap section alt" aria-labelledby="feat-title">
+    <h2 id="feat-title">Built for the bear scene</h2>
     <div class="cards three">
-      <article class="card">
-        <span class="icon" aria-hidden="true">Aa</span>
-        <h3>Comfortable to read</h3>
-        <p>Large type by default, strong contrast, and a layout that behaves when you zoom. Nothing tiny, nothing flashing, nothing moving on its own.</p>
-      </article>
-      <article class="card">
-        <span class="icon" aria-hidden="true">••</span>
-        <h3>Discreet billing</h3>
-        <p>A plain descriptor on your statement, itemised receipts by email, and a renewal reminder before every charge.</p>
-      </article>
-      <article class="card">
-        <span class="icon" aria-hidden="true">✕</span>
-        <h3>Cancel in one click</h3>
-        <p>No phone calls, no chat queues, no “are you sure” loops. Cancel from your account page and access continues to the end of the period you paid for.</p>
-      </article>
+      <article class="card"><h3>Nearby grid</h3><p>Who’s around you, with distance shown in rounded buckets — never an exact address.</p></article>
+      <article class="card"><h3>Filters that matter</h3><p>Age, body type, looks and tags. Set it once, then browse without noise.</p></article>
+      <article class="card"><h3>Chat with intent</h3><p>One-to-one messages, taps and favourites. Media sharing with moderation on every upload.</p></article>
+      <article class="card"><h3>Private albums</h3><p>Share a locked album with people you choose. Reported content is reviewed within 24 hours.</p></article>
+      <article class="card"><h3>The private studio</h3><p>Trailers play in the app; the full library streams on the members’ web player, opened with the same account. One subscription covers both.</p></article>
+      <article class="card"><h3>Safety first</h3><p>Block and report on every screen, photo screening before upload, and a human review queue with appeals.</p></article>
     </div>
   </section>
 
   <section id="plans" class="wrap section" aria-labelledby="plans-title">
     <h2 id="plans-title">Membership</h2>
-    <p class="section-note">Indicative pricing shown; the final price is set at launch.</p>
-    <div class="cards two">
-      <article class="card plan">
-        <h3>Monthly</h3>
-        <p class="price"><span class="amount">$19.99</span><span class="per">/ month</span></p>
-        <ul>
-          <li>Full library access</li>
-          <li>New releases every week</li>
-          <li>Cancel any time</li>
-        </ul>
-        <button type="button" class="btn primary wide" disabled aria-describedby="join-note">Join — opens at launch</button>
-      </article>
-      <article class="card plan featured">
-        <p class="badge">Best value</p>
-        <h3>Annual</h3>
-        <p class="price"><span class="amount">$199</span><span class="per">/ year</span></p>
-        <ul>
-          <li>Everything in Monthly</li>
-          <li>Two months free</li>
-          <li>Priority support</li>
-        </ul>
-        <button type="button" class="btn primary wide" disabled aria-describedby="join-note">Join — opens at launch</button>
-      </article>
+    <p class="section-note">Indicative pricing, modelled on the market; the final price is set at launch.</p>
+
+    <div class="table-scroll" role="region" aria-label="Plan comparison" tabindex="0">
+      <table class="plan-table">
+        <thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col" class="hl">PRO</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">See who’s nearby</th><td>Yes</td><td class="hl">Yes</td></tr>
+          <tr><th scope="row">Chat</th><td>Limited</td><td class="hl">Unlimited</td></tr>
+          <tr><th scope="row">Filters &amp; private albums</th><td>Basic</td><td class="hl">Advanced</td></tr>
+          <tr><th scope="row">Hide distance &amp; incognito</th><td>—</td><td class="hl">Yes</td></tr>
+          <tr><th scope="row">Private studio library</th><td>Trailers</td><td class="hl">Full access</td></tr>
+          <tr><th scope="row">Ads</th><td>Yes</td><td class="hl">None</td></tr>
+        </tbody>
+      </table>
     </div>
-    <p id="join-note" class="fineprint">Joining is disabled while this is a preview. Age verification (18+) is required at signup and takes about a minute.</p>
+
+    <div class="price-row">
+      <span class="price-chip"><b>$9.99</b> / month</span>
+      <span class="price-chip"><b>$44.99</b> / 6 months <em>save 25%</em></span>
+    </div>
+    <p class="fineprint">In the app, subscriptions are billed by Apple or Google; on the web, by a card processor. Prices shown are indicative and include the studio library.</p>
+    <button type="button" class="btn primary" disabled aria-describedby="join-note">Join — opens at launch</button>
+    <p id="join-note" class="fineprint">Joining is disabled while this is a preview. Age verification (18+) is required.</p>
+  </section>
+
+  <section id="safety" class="wrap section" aria-labelledby="safety-title">
+    <h2 id="safety-title">Safety is a feature, not a policy page</h2>
+    <div class="cards two">
+      <article class="card flat"><h3>Moderated by people, at speed</h3><p>Photos and reported messages are screened automatically, then reviewed by a human team with a 24-hour response target. Appeals go to a second reviewer, not the same queue.</p></article>
+      <article class="card flat"><h3>Privacy by design</h3><p>Distances are rounded, precise coordinates are never shown, and you can hide your distance entirely on PRO. Verification data is minimised — a pass/fail result, nothing more.</p></article>
+      <article class="card flat"><h3>No non-consensual imagery</h3><p>Sharing someone’s images without consent is an immediate ban and a report to the platform — including AI-generated images, per current store rules.</p></article>
+      <article class="card flat"><h3>Block and report, everywhere</h3><p>Every profile and every chat has a block and a report control. Blocking is instant and mutual.</p></article>
+    </div>
   </section>
 
   <section id="accessibility" class="wrap section alt" aria-labelledby="acc-title">
     <h2 id="acc-title">Designed for 29 to 100</h2>
     <p class="section-note">Accessibility is a requirement of this build, not a setting buried in a menu.</p>
     <div class="cards three">
-      <article class="card flat">
-        <h3>Readable at a glance</h3>
-        <p>20px base type, 1.6 line spacing, short lines, and support for 200% zoom without loss of content.</p>
-      </article>
-      <article class="card flat">
-        <h3>Keyboard and screen reader</h3>
-        <p>Every control reachable by keyboard, visible focus outlines, and tested with screen readers — WCAG 2.2 AA is the target.</p>
-      </article>
-      <article class="card flat">
-        <h3>No surprises</h3>
-        <p>No autoplay, no pop-ups, no countdown timers. Reduced-motion preferences are respected throughout.</p>
-      </article>
+      <article class="card flat"><h3>Readable at a glance</h3><p>20px base type, 1.6 line spacing, and support for 200% zoom without losing content or controls.</p></article>
+      <article class="card flat"><h3>Keyboard and screen reader</h3><p>Visible focus, labelled controls, and screen-reader testing — WCAG 2.2 AA is the target on web and in the app.</p></article>
+      <article class="card flat"><h3>No surprises</h3><p>No autoplay, no pop-ups, no countdown timers. Reduced-motion preferences are respected.</p></article>
     </div>
   </section>
 
   <section id="faq" class="wrap section" aria-labelledby="faq-title">
     <h2 id="faq-title">Common questions</h2>
     <details>
+      <summary>When does the app launch, and on what platforms?</summary>
+      <p>iOS and Android at launch, distributed through the App Store and Google Play, with the same account usable on the web. Both stores require age rules for dating apps; verification handles that once, at signup.</p>
+    </details>
+    <details>
       <summary>What appears on my bank statement?</summary>
-      <p>A plain, neutral descriptor set by the payment provider — never the studio name or anything explicit. Receipts arrive by email with a matching reference.</p>
+      <p>Subscriptions bought in the app are billed by Apple or Google under their standard descriptors. Web subscriptions use a plain, neutral descriptor set by the card processor — never the studio name or anything explicit.</p>
     </details>
     <details>
       <summary>How is my age verified?</summary>
-      <p>At signup, a specialist verification service confirms you are 18 or older. Only a pass or fail result is kept by the site — never a copy of your ID.</p>
+      <p>A specialist service confirms you are 18 or older at signup. The site keeps only a pass/fail result and a timestamp — never a copy of your ID.</p>
+    </details>
+    <details>
+      <summary>Is my exact location shown?</summary>
+      <p>No. Distance is rounded and never precise. PRO members can hide distance altogether.</p>
     </details>
     <details>
       <summary>How do I cancel?</summary>
-      <p>From your account page, in one step. Access continues until the end of the period you have paid for, and no further charges are made.</p>
+      <p>In the app store settings if you subscribed there, or in one click on the web account page. Access continues to the end of the period you paid for.</p>
     </details>
     <details>
-      <summary>Can I get help if something is hard to use?</summary>
-      <p>Yes. A support channel at launch will handle billing questions, playback problems, and accessibility assistance, including for members who find digital steps difficult.</p>
-    </details>
-    <details>
-      <summary>Where is my data kept?</summary>
-      <p>Account data is stored securely, verification data is minimised, and nothing is sold. The full privacy notice is published at launch.</p>
+      <summary>Is the content moderated?</summary>
+      <p>Yes — automatic screening plus a human review team, with block and report controls on every profile and chat. The full community guidelines and moderation policy publish at launch.</p>
     </details>
   </section>
 
@@ -138,8 +167,8 @@
 
 <footer class="site">
   <div class="wrap">
-    <p class="foot-brand">Studio Membership</p>
-    <p class="fineprint">Preview build · Adults 18+ only · © 2026. Terms, privacy notice and §2257 statement are published at launch.</p>
+    <p class="foot-brand">Studio</p>
+    <p class="fineprint">Preview build · Adults 18+ only · © 2026. Terms, privacy notice and §2257 statement are published at launch. Not affiliated with any other app or brand.</p>
   </div>
 </footer>
 
